@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="es-PE" data-theme="oscuro">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Personar — los nuevos sonidos de artistas peruanos</title>
+<meta name="description" content="Personar busca todos los días la música peruana que acaba de salir y la reúne cada semana, con links para escucharla. Por Aquí Suena Perú.">
+<!-- Fase de prueba: fuera de buscadores. Quitar esta línea y robots.txt al hacerla pública. -->
+<meta name="robots" content="noindex, nofollow">
+<link rel="preload" href="fonts/Archivo-Black.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="tokens.css">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header class="tope">
+  <a class="logo" href="https://www.aquisuenaperu.com" aria-label="Aquí Suena Perú">
+    <img src="logo-asp-horizontal-blanco.svg" alt="Aquí Suena Perú" width="151" height="36">
+  </a>
+  <p class="pulso t-asp-mono" id="pulso" aria-live="polite">Sintonizando…</p>
+</header>
+
+<section class="afiche">
+  <p class="t-asp-eyebrow antetitulo">Aquí suena lo nuevo</p>
+  <h1 class="titulo">Personar</h1>
+  <div class="afiche-pie">
+    <p class="bajada">Buscando los nuevos sonidos de artistas peruanos. Un radar que sale todos los días y cada semana te deja la lista, lista para escuchar.</p>
+    <div class="ecualizador" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+  </div>
+</section>
+
+<main>
+  <div class="controles">
+    <div class="pestanas" role="tablist" aria-label="Qué ver">
+      <button class="pestana" role="tab" data-vista="c" aria-selected="true">Confirmados <span id="n-c"></span></button>
+      <button class="pestana" role="tab" data-vista="p" aria-selected="false">Por confirmar <span id="n-p"></span></button>
+    </div>
+    <label class="buscador">
+      <span class="oculto">Buscar artista o título</span>
+      <input type="search" id="buscar" placeholder="Busca un artista o un título" autocomplete="off">
+    </label>
+  </div>
+
+  <div class="filtros" id="tipos" aria-label="Formato"></div>
+  <div class="filtros" id="generos" aria-label="Género"></div>
+
+  <p class="nota-vista" id="nota-vista" hidden>
+    Estos hallazgos todavía no tienen confirmado que el artista sea peruano. Revísalos: lo que apruebes entra al radar y lo que descartes no vuelve a aparecer. Cada decisión se aplica en la siguiente vuelta del robot.
+  </p>
+
+  <div id="semanas"></div>
+  <p class="vacio" id="vacio" hidden>Nada suena con ese filtro. Prueba con otro.</p>
+</main>
+
+<footer class="pie">
+  <p class="t-asp-eyebrow">Hecho por Aquí Suena Perú</p>
+  <p class="pie-texto">Personar reúne lanzamientos publicados en Deezer por artistas de nuestra semilla peruana y por quienes colaboran con ellos. ¿Falta alguien o se coló alguien? Avísanos.</p>
+</footer>
+
+<script src="app.js" defer></script>
+</body>
+</html>
